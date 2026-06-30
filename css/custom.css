@@ -1,0 +1,67 @@
+/* Star Link header customization */
+#header,
+#header.header-scrolled {
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+#header #logo img {
+  display: block;
+  width: auto;
+  max-height: 64px;
+}
+
+.nav-menu a {
+  color: #222;
+  text-align: center;
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+}
+
+.nav-menu a:hover,
+.nav-menu .menu-active > a {
+  color: #f53f51;
+}
+
+.nav-menu .menu-btn > a,
+.nav-menu .menu-btn > a:hover {
+  color: #fff;
+}
+
+#mobile-nav-toggle {
+  top: 24px;
+}
+
+@media (max-width: 768px) {
+  #header #logo img {
+    max-height: 50px;
+  }
+
+  #mobile-nav-toggle {
+    top: 20px;
+  }
+}
+
+.banner-content h1 {
+  color: #fff;
+  font-size: 52px;
+}
+
+.banner-content p {
+  color: #fff;
+}
+
+@media (max-width: 1199px) {
+  .banner-content h1 {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner-content h1 {
+    font-size: 32px;
+  }
+}
